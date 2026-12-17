@@ -40,6 +40,7 @@ This project implements a machine-learning-based product recommendation system u
 pip install -r requirements.txt
 python user_clustering.py
 python recommendation_output.py
+python model_evaluation.py
 ```
 
 ## Model Evaluation
